@@ -13,7 +13,7 @@
 * 上传数据功能
 * 从服务器同步数据的功能
 * 拍照功能√
-* 照片浏览功能
+* 照片浏览功能√
 * 生成Id方式修改，去掉短横杠√
 * 处理样地 样方 temp_saves_tate 放弃后删除的逻辑 应该硬删除 然后触发级联删除机制 相关照片也是级联删除√
 * 在update insert方法中更新update_at create_at√
@@ -24,3 +24,4 @@
 * 地图界面marker美化 放大
 * TODO userid1
 * main页面的fragment共用viewmodel√
+* 设置界面

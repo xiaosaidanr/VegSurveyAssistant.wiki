@@ -19,7 +19,7 @@
 * tempsave之后意外关闭 tempsave的保留在数据库里面怎么处理√
 * 为上传修改数据model的格式 uploadAt等√
 * 地图界面marker美化 放大
-* **//TODO userid1**
+* **//TODO userid1**√
 * 设置页面
 * **User建立和获取**
 * **登录注册功能**
